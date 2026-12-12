@@ -1,0 +1,9 @@
+cnx_s384	0.9163	{'model': 'convnext_small.fb_in22k_ft_in1k_384', 'tag': 'cnx_s384', 'img': 384, 'bs': 32, 'epochs': 15, 'lr': 0.0002, 'llrd': 0.8, 'wd': 0.05, 'dp': 0.1, 'ema': 0.99, 'ls': 0.1, 'folds': '0,1,2,3,4', 'seed': 0, 'extra': ''}
+eva02_b448	0.9291	{'model': 'eva02_base_patch14_448.mim_in22k_ft_in22k_in1k', 'tag': 'eva02_b448', 'img': 448, 'bs': 16, 'epochs': 15, 'lr': 5e-05, 'llrd': 0.75, 'wd': 0.05, 'dp': 0.1, 'ema': 0.99, 'ls': 0.1, 'folds': '0,1,2,3,4', 'seed': 0, 'extra': ''}
+dinov2_b448	0.9270	{'model': 'vit_base_patch14_dinov2.lvd142m', 'tag': 'dinov2_b448', 'img': 448, 'bs': 16, 'epochs': 15, 'lr': 5e-05, 'llrd': 0.75, 'wd': 0.05, 'dp': 0.1, 'ema': 0.99, 'ls': 0.1, 'folds': '0,1,2,3,4', 'seed': 0, 'extra': ''}
+fz_dinov2L	0.8991	frozen {'model': 'vit_large_patch14_dinov2.lvd142m', 'tag': 'fz_dinov2L', 'img': 448, 'bs': 8, 'setsize': True}
+fz_siglip	0.9103	frozen {'model': 'vit_so400m_patch14_siglip_384.webli', 'tag': 'fz_siglip', 'img': 384, 'bs': 8, 'setsize': False}
+fz_eva02L	0.8992	frozen {'model': 'eva02_large_patch14_448.mim_m38m_ft_in22k_in1k', 'tag': 'fz_eva02L', 'img': 448, 'bs': 4, 'setsize': False}
+eva02_b448_s1	0.9358	{'model': 'eva02_base_patch14_448.mim_in22k_ft_in22k_in1k', 'tag': 'eva02_b448_s1', 'img': 448, 'bs': 16, 'epochs': 15, 'lr': 5e-05, 'llrd': 0.75, 'wd': 0.05, 'dp': 0.1, 'ema': 0.99, 'ls': 0.1, 'folds': '0,1,2,3,4', 'seed': 1, 'extra': ''}
+eva02_b448_pl	0.9336	{'model': 'eva02_base_patch14_448.mim_in22k_ft_in22k_in1k', 'tag': 'eva02_b448_pl', 'img': 448, 'bs': 16, 'epochs': 15, 'lr': 5e-05, 'llrd': 0.75, 'wd': 0.05, 'dp': 0.1, 'ema': 0.99, 'ls': 0.1, 'folds': '0,1,2,3,4', 'seed': 2, 'extra': 'outputs/pseudo_v1.npz'}
+dinov2_b448_pl	0.9346	{'model': 'vit_base_patch14_dinov2.lvd142m', 'tag': 'dinov2_b448_pl', 'img': 448, 'bs': 16, 'epochs': 15, 'lr': 5e-05, 'llrd': 0.75, 'wd': 0.05, 'dp': 0.1, 'ema': 0.99, 'ls': 0.1, 'folds': '0,1,2,3,4', 'seed': 2, 'extra': 'outputs/pseudo_v1.npz'}
