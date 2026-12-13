@@ -1,4 +1,6 @@
-# All-sky cloud classification: getting an honest score from small, noisy data
+# What cloud is this?
+
+*Getting an honest score from small, noisy data*
 
 **TU Berlin Machine Learning Hackathon, 12 December 2026 · 1st place (LightningChart data-visualisation prize) · 2nd place (main challenge)**
 
