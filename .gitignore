@@ -1,0 +1,11 @@
+# Dataset belongs to the organisers (TU Berlin); not redistributed here
+data/
+
+# Per-fold checkpoints and raw run output
+outputs/folds/
+outputs/run_*.txt
+
+.venv/
+__pycache__/
+*.pyc
+.vscode/
